@@ -1,15 +1,6 @@
 # UCAT Journey · 2029
 A local-first, responsive study dashboard for your independent UCAT preparation. It runs directly in a browser using plain HTML, CSS and JavaScript. There are no build dependencies, subscriptions, analytics trackers, or external libraries.
 
-## Publish on GitHub Pages
-1. Extract the ZIP. Create a new GitHub repository, e.g. `ucat-journey`.
-2. Upload the contents of the extracted folder (not the ZIP). Make sure `index.html` is at the repository root.
-3. Under **Settings → Pages**, select **Deploy from a branch**, then `main` and `/ (root)`. Save.
-4. GitHub will show the live URL after deployment. Open it on desktop, iPad or phone. You can add the URL to your home screen.
-5. Do not upload your personal JSON backups, credentials, or provider question content to a public repository.
-
-To preview locally, simply open `index.html`, or run `python3 -m http.server 8000` from the extracted directory and visit `http://localhost:8000`. No build step.
-
 ## What is included
 - Overview: question target, weekly progress, practice activity, question accuracy, hours, mock scores, error count.
 - Roadmap: editable milestone additions and checklists for Medify in 2027, MedEntry in 2028–29.

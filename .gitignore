@@ -1,0 +1,4 @@
+ucat-journey-backup-*.json
+ucat-practice-log.csv
+.env
+.DS_Store
